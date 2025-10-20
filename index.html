@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FrameCraft Studio – Film-Inspired Design</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <header class="banner">
+    <div class="banner-overlay"></div>
+    <div class="banner-content">
+      <h1>FrameCraft Studio</h1>
+      <p>Designing tangible art inspired by cinematic worlds.</p>
+      <a href="#services" class="btn">Explore Our Work</a>
+    </div>
+  </header>
+
+  <section id="about" class="section about">
+    <div class="container">
+      <h2>Our Vision</h2>
+      <p>
+        We are a collective of designers and film enthusiasts turning visual storytelling 
+        into tangible experiences. Every frame holds emotion — we craft it into art you can touch.
+      </p>
+    </div>
+  </section>
+
+  <section id="services" class="section services">
+    <div class="container">
+      <h2>What We Do</h2>
+      <div class="card-grid">
+        <div class="card">
+          <h3>Custom Merchandise</h3>
+          <p>From concept posters to collectible artifacts, we transform iconic frames into timeless designs.</p>
+        </div>
+        <div class="card">
+          <h3>Brand Collaborations</h3>
+          <p>We partner with film festivals and brands to create immersive, narrative-driven product lines.</p>
+        </div>
+        <div class="card">
+          <h3>Visual Identity</h3>
+          <p>Crafting cinematic branding systems — film titles, key art, and graphic storytelling tools.</p>
+        </div>
+        <div class="card">
+          <h3>Art Editions</h3>
+          <p>Limited edition art prints and film-inspired collectibles for true cinephiles.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="portfolio" class="section portfolio">
+    <div class="container">
+      <h2>Selected Works</h2>
+      <div class="image-grid">
+        <div class="image-card">
+          <img src="https://picsum.photos/600/400?grayscale&random=1" alt="Work 1">
+          <div class="image-caption">In the Mood for Art</div>
+        </div>
+        <div class="image-card">
+          <img src="https://picsum.photos/600/400?grayscale&random=2" alt="Work 2">
+          <div class="image-caption">Film Festival Edition</div>
+        </div>
+        <div class="image-card">
+          <img src="https://picsum.photos/600/400?grayscale&random=3" alt="Work 3">
+          <div class="image-caption">Modern Noir Series</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="section contact">
+    <div class="container">
+      <h2>Get in Touch</h2>
+      <p>Let’s bring cinematic stories into your brand world.</p>
+      <p><a href="mailto:hello@framecraftstudio.com" class="email">hello@framecraftstudio.com</a></p>
+      <div class="socials">
+        <a href="#">Instagram</a>
+        <a href="#">Behance</a>
+        <a href="#">LinkedIn</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="signup" class="section signup">
+    <div class="container">
+      <h2>Join Our Creative Circle</h2>
+      <p>Be part of our cinematic design community — receive insights, releases, and collaboration news.</p>
+
+      <div class="form-wrapper">
+        <form id="multiForm">
+          <div class="form-step active" data-step="1">
+            <label>What's your name?</label>
+            <input type="text" id="name" required />
+            <button type="button" class="next-btn">Next</button>
+          </div>
+
+          <div class="form-step" data-step="2">
+            <label>What's your email?</label>
+            <input type="email" id="email" required />
+            <button type="button" class="next-btn">Next</button>
+          </div>
+
+          <div class="form-step" data-step="3">
+            <label>What interests you most?</label>
+            <select id="interest">
+              <option>Film merchandise</option>
+              <option>Collaborations</option>
+              <option>Design news</option>
+              <option>All of the above</option>
+            </select>
+            <button type="button" class="next-btn">Next</button>
+          </div>
+
+          <div class="form-step" data-step="4">
+            <label>One word that describes your connection to film:</label>
+            <input type="text" id="keyword" />
+            <button type="button" class="next-btn">Submit</button>
+          </div>
+
+          <div class="form-step" data-step="5">
+            <h3>Thank you!</h3>
+            <p>Welcome to FrameCraft’s creative network.<br>We’ll be in touch soon.</p>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>© 2025 FrameCraft Studio. All rights reserved.</p>
+  </footer>
+</body>
+</html>
